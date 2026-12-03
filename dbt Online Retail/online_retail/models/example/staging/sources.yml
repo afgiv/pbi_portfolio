@@ -1,0 +1,44 @@
+version: 1
+
+sources:
+  - name: raw_data
+    description: "Raw data from the online retail source loaded into PostgreSQL via Python
+      with total rows as 1067371 and 8 columns"
+    schema: staging
+    database: online_retail
+    tables:
+      - name: raw_data
+        description: "Raw transaction data before transformations"
+        columns:
+          - name: invoice
+            description: "Invoice number for the transaction"
+            tests:
+              - not_null
+          - name: stock_code
+            description: "Stock code or account code for the item/s"
+            tests:
+              - not_null
+          - name: description
+            description: "Description of the item or purchased product"
+            tests:
+              - not_null
+          - name: quantity
+            description: "Quantity of the item purchased"
+            tests:
+              - not_null
+          - name: invoice_date
+            description: "Date and time of the transaction"
+            tests:
+              - not_null
+          - name: price
+            description: "Price of the item purchased"
+            tests:
+              - not_null
+          - name: customer_id
+            description: "Unique identifier for the customer"
+            tests:
+              - not_null
+          - name: country
+            description: "Country where the transaction took place"
+            tests:
+              - not_null
