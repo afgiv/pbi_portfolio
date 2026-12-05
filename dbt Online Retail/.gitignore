@@ -1,0 +1,17 @@
+# dbt generated artifacts
+target/
+dbt_packages/
+logs/
+
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local OS / editor clutter
+.DS_Store
+Thumbs.db
+
+# Never commit local credentials if copied into the repo
+profiles.yml
